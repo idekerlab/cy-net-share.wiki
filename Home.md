@@ -16,7 +16,7 @@ Currently, this is in beta.  If you have any problems, please send them from iss
 1. (Optional) Export your custom Visual Style file as JSON (_File-->Export-->Style..._)
 
 #### Share Your Network
-1. Open _CyNetShare_ project page
+1. Open _CyNetShare_ [project web site](http://idekerlab.github.io/cy-net-share/).
 
 ### Share as Gist
 
