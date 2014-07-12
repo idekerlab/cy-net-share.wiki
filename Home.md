@@ -14,9 +14,14 @@ Currently, this is in beta.  If you have any problems, please send them from iss
 1. Select _File-->Export-->Network..._
 1. Save your network as Cytoscape.js JSON file (.cyjs)
 1. (Optional) Export your custom Visual Style file as JSON (_File-->Export-->Style..._)
+1. Put your files in public locations (e.g. Dropbox shared folder)
+1. Copy the file URL
 
 #### Share Your Network
-1. Open _CyNetShare_ [project web site](http://idekerlab.github.io/cy-net-share/).
+1. Open _CyNetShare_ [project web site](http://idekerlab.github.io/cy-net-share/)
+1. Paste the network file URL to the _Graph URL_ text box
+1. (Optional) Paste the location of your custom Style JSON file
+1. Press __Visualize__ button
 
 ### Share as Gist
 
