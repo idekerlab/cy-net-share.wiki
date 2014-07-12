@@ -8,11 +8,15 @@ Currently, this is in beta.  If you have any problems, please send them from iss
 ## How to Use
 
 ### Share Single Network File
+#### Prepare your data (Cytoscape 3.1 or later)
 1. Visualize your networks in Cytoscape
 1. Select the network you want to export
 1. Select _File-->Export-->Network..._
 1. Save your network as Cytoscape.js JSON file (.cyjs)
 1. (Optional) Export your custom Visual Style file as JSON (_File-->Export-->Style..._)
+
+#### Share Your Network
+1. Open _CyNetShare_ project page
 
 ### Share as Gist
 
