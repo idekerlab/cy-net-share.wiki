@@ -1,7 +1,7 @@
 # CyGraphShare User Guide (Beta)
 
 ## Introduction
-CyNetShare is a very simple web application to share [Cytoscape](http://www.cytoscape.org/) generated network visualizations as interactive web-based views.
+CyNetShare is a very simple web application to share [Cytoscape](http://www.cytoscape.org/) generated network visualizations as interactive web-based views.  The only requirement to share your network visualizations is upload the files in public location (Dropbox public folder, your own web server, etc.).
 
 Currently, this is in beta.  If you have any problems, please send them from issue tracker. 
 
@@ -10,7 +10,9 @@ Currently, this is in beta.  If you have any problems, please send them from iss
 ### Share Single Network File
 1. Visualize your networks in Cytoscape
 1. Select the network you want to export
-
+1. Select _File-->Export-->Network..._
+1. Save your network as Cytoscape.js JSON file (.cyjs)
+1. (Optional) Export your custom Visual Style file as JSON (_File-->Export-->Style..._)
 
 ### Share as Gist
 
