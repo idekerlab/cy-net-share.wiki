@@ -1,9 +1,9 @@
-# CyGraphShare User Guide (Beta)
+# CyNetShare User Guide
 
 ## Introduction
 CyNetShare is a very simple web application to share [Cytoscape](http://www.cytoscape.org/) generated network visualizations as interactive web-based views.  The only requirement to share your network visualizations is upload the files in public location (Dropbox public folder, your own web server, etc.).
 
-Currently, this is in beta.  If you have any problems, please send them from issue tracker. 
+If you have any problems, please note them in this web site's issue tracker. 
 
 ## How to Use
 
